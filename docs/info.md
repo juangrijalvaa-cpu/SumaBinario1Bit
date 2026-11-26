@@ -17,4 +17,4 @@ Se hace una secuencia con 3 interruptores normalmente abiertos que representan a
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Se necesitan 3 interruptores externos pueden ser botones pulsadores o interruptores DIN, ademas de 2 leds indicadores donde se mostrara el resultado
