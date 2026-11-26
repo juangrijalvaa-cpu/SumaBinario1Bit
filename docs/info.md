@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Es un sumador binario de un bit con acarreo de entrada, como resultado arroja la suma de dos numeros binarios de 1 bit (A y B) y el acarreo de Entrada (Cin)
 
 ## How to test
 
-Explain how to use your project
+Se hace una secuencia con 3 interruptores normalmente abiertos que representan a las entradas A, B y Cin donde cada uno representa las entradas y el resultado de la suma de los 3 bits de entrada se muestra en dos leds indicadores
 
 ## External hardware
 
